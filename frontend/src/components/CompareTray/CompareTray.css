@@ -1,0 +1,77 @@
+.compare-tray {
+  align-self: center;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  width: min(calc(100% - 48px), 820px);
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #fff;
+  color: #1b1a19;
+  box-shadow: 0 6px 20px rgb(15 23 42 / 9%);
+}
+
+.compare-tray-chips {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  flex: 1;
+  min-width: 180px;
+}
+
+.compare-tray-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f3f6fa;
+  border: 1px solid #e2e8f0;
+  font-size: 12px;
+  color: #1b1a19;
+}
+
+.compare-tray-chip-label {
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.compare-tray-chip-remove {
+  display: inline-flex;
+  align-items: center;
+  background: none;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  padding: 0;
+  font-size: 14px;
+}
+
+.compare-tray-chip-remove:hover {
+  color: #1b1a19;
+}
+
+.compare-tray-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.compare-tray-clear {
+  color: #605e5c !important;
+}
+
+@media (max-width: 560px) {
+  .compare-tray {
+    width: calc(100% - 20px);
+    gap: 8px;
+    padding: 10px 12px;
+  }
+}
